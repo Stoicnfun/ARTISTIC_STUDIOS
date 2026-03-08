@@ -1,0 +1,5 @@
+{
+  "name": "Artistic Design Studio",
+  "description": "Premium interior design services in Wakad, Pune. Specializing in residential, commercial, and 3D interior design since 2019.",
+  "requestFramePermissions": ["geolocation"]
+}
